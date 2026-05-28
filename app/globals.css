@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 33% 97%;
+  --foreground: 220 38% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 38% 15%;
+  --primary: 216 73% 12%;
+  --primary-foreground: 40 42% 96%;
+  --secondary: 39 48% 57%;
+  --secondary-foreground: 216 73% 12%;
+  --muted: 40 24% 91%;
+  --muted-foreground: 218 18% 37%;
+  --accent: 39 48% 57%;
+  --accent-foreground: 216 73% 12%;
+  --destructive: 0 72% 46%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 218 18% 84%;
+  --input: 218 18% 84%;
+  --ring: 39 48% 57%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+.nexora-section {
+  padding-block: clamp(3.5rem, 8vw, 6.5rem);
+}
+
+@keyframes testimonial-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 0.625rem));
+  }
+}
+
+.animate-testimonial-marquee {
+  animation: testimonial-marquee 36s linear infinite;
+  will-change: transform;
+}
+
+.animate-testimonial-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-testimonial-marquee {
+    animation: none;
+  }
+}

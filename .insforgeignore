@@ -1,0 +1,19 @@
+.DS_Store
+.env
+.env.local
+.env*.local
+.git
+.insforge
+.next
+.playwright-mcp
+node_modules
+tmp
+tsconfig.tsbuildinfo
+
+# Local scratch / legacy source assets not used by the app
+logo 2.png
+logo 3.png
+logo1.png
+nexoraneo-home.png
+research-hero-after*.png
+research-hero-*.png
